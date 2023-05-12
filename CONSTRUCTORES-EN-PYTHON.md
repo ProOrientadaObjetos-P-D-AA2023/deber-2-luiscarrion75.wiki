@@ -1,1 +1,1 @@
-1. 
+1. En Python, un constructor es un método especial que se utiliza para inicializar los atributos de una clase cuando se crea un objeto de esa clase. El constructor se llama automáticamente cuando se crea un objeto utilizando la sintaxis ****nombre_de_la_clase(argumentos_del_constructor)****. En Python, el constructor se llama ****__init__()**** y debe tener el parámetro ****self**** como primer argumento. Los atributos se definen utilizando la sintaxis ****self.atributo = valor dentro del constructor****.
